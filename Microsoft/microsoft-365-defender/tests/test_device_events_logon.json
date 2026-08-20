@@ -1,9 +1,9 @@
 {
   "input": {
-    "message": "{\"time\":\"2025-08-28T13:45:40.0045125Z\",\"tenantId\":\"tenant-test\",\"operationName\":\"Publish\",\"category\":\"AdvancedHunting-DeviceLogonEvents\",\"_TimeReceivedBySvc\":\"2025-08-28T13:43:56.5953305Z\",\"properties\":{\"AccountName\":\"$\",\"AccountDomain\":\"$\",\"LogonType\":\"Network\",\"DeviceName\":\"example.com\",\"DeviceId\":\"device-test\",\"ReportId\":270478,\"AccountSid\":null,\"AppGuardContainerId\":\"\",\"LogonId\":null,\"RemoteIP\":\"1.1.1.1\",\"RemotePort\":63914,\"RemoteDeviceName\":\"kali\",\"ActionType\":\"LogonFailed\",\"InitiatingProcessId\":\"0\",\"InitiatingProcessCreationTime\":null,\"InitiatingProcessFileName\":null,\"InitiatingProcessFolderPath\":null,\"InitiatingProcessSHA1\":null,\"InitiatingProcessSHA256\":null,\"InitiatingProcessMD5\":null,\"InitiatingProcessCommandLine\":null,\"InitiatingProcessAccountName\":null,\"InitiatingProcessAccountDomain\":null,\"InitiatingProcessAccountSid\":null,\"InitiatingProcessTokenElevation\":\"None\",\"InitiatingProcessIntegrityLevel\":null,\"InitiatingProcessParentId\":\"0\",\"InitiatingProcessParentCreationTime\":null,\"InitiatingProcessParentFileName\":null,\"AdditionalFields\":\"{\\\"IsLocalLogon\\\":false}\",\"RemoteIPType\":\"Private\",\"IsLocalAdmin\":null,\"InitiatingProcessAccountUpn\":null,\"InitiatingProcessAccountObjectId\":null,\"Protocol\":\"NTLM\",\"FailureReason\":\"InvalidUserNameOrPassword\",\"InitiatingProcessFileSize\":null,\"InitiatingProcessVersionInfoCompanyName\":null,\"InitiatingProcessVersionInfoProductName\":null,\"InitiatingProcessVersionInfoProductVersion\":null,\"InitiatingProcessVersionInfoInternalFileName\":null,\"InitiatingProcessVersionInfoOriginalFileName\":null,\"InitiatingProcessVersionInfoFileDescription\":null,\"InitiatingProcessSessionId\":\"11111111-1111-1111-1111-111111111111\",\"IsInitiatingProcessRemoteSession\":\"11111111-1111-1111-1111-111111111111\",\"InitiatingProcessRemoteSessionDeviceName\":null,\"InitiatingProcessRemoteSessionIP\":null,\"InitiatingProcessUniqueId\":\"11111111-1111-1111-1111-111111111111\",\"Timestamp\":\"2025-08-28T13:42:11.0632078Z\",\"MachineGroup\":null},\"Tenant\":\"DefaultTenant\"}"
+    "message": "{\"time\":\"2025-08-28T13:42:11.0632072Z\",\"tenantId\":\"11111111-1111-1111-1111-111111111111\",\"operationName\":\"Publish\",\"category\":\"AdvancedHunting-DeviceLogonEvents\",\"properties\":{\"AccountName\":\"user1\",\"AccountDomain\":\"example.com\",\"LogonType\":\"Interactive\",\"DeviceId\":\"68b329da9893e34099c7d8ad5cb9c940\",\"DeviceName\":\"example.com\",\"ReportId\":21833,\"Timestamp\":\"2025-08-28T13:42:11.0632072Z\",\"AccountSid\":\"S-1-1-11-1-1\",\"AppGuardContainerId\":\"\",\"LogonId\":111111,\"RemoteIP\":\"1.1.1.1\",\"RemotePort\":null,\"RemoteDeviceName\":\"\",\"ActionType\":\"InvalidUserNameOrPassword\",\"MachineGroup\":\"UnassignedGroup\"},\"Tenant\":\"DefaultTenant\"}"
   },
   "expected": {
-    "message": "{\"time\":\"2025-08-28T13:45:40.0045125Z\",\"tenantId\":\"tenant-test\",\"operationName\":\"Publish\",\"category\":\"AdvancedHunting-DeviceLogonEvents\",\"_TimeReceivedBySvc\":\"2025-08-28T13:43:56.5953305Z\",\"properties\":{\"AccountName\":\"$\",\"AccountDomain\":\"$\",\"LogonType\":\"Network\",\"DeviceName\":\"example.com\",\"DeviceId\":\"device-test\",\"ReportId\":270478,\"AccountSid\":null,\"AppGuardContainerId\":\"\",\"LogonId\":null,\"RemoteIP\":\"1.1.1.1\",\"RemotePort\":63914,\"RemoteDeviceName\":\"kali\",\"ActionType\":\"LogonFailed\",\"InitiatingProcessId\":\"0\",\"InitiatingProcessCreationTime\":null,\"InitiatingProcessFileName\":null,\"InitiatingProcessFolderPath\":null,\"InitiatingProcessSHA1\":null,\"InitiatingProcessSHA256\":null,\"InitiatingProcessMD5\":null,\"InitiatingProcessCommandLine\":null,\"InitiatingProcessAccountName\":null,\"InitiatingProcessAccountDomain\":null,\"InitiatingProcessAccountSid\":null,\"InitiatingProcessTokenElevation\":\"None\",\"InitiatingProcessIntegrityLevel\":null,\"InitiatingProcessParentId\":\"0\",\"InitiatingProcessParentCreationTime\":null,\"InitiatingProcessParentFileName\":null,\"AdditionalFields\":\"{\\\"IsLocalLogon\\\":false}\",\"RemoteIPType\":\"Private\",\"IsLocalAdmin\":null,\"InitiatingProcessAccountUpn\":null,\"InitiatingProcessAccountObjectId\":null,\"Protocol\":\"NTLM\",\"FailureReason\":\"InvalidUserNameOrPassword\",\"InitiatingProcessFileSize\":null,\"InitiatingProcessVersionInfoCompanyName\":null,\"InitiatingProcessVersionInfoProductName\":null,\"InitiatingProcessVersionInfoProductVersion\":null,\"InitiatingProcessVersionInfoInternalFileName\":null,\"InitiatingProcessVersionInfoOriginalFileName\":null,\"InitiatingProcessVersionInfoFileDescription\":null,\"InitiatingProcessSessionId\":\"11111111-1111-1111-1111-111111111111\",\"IsInitiatingProcessRemoteSession\":\"11111111-1111-1111-1111-111111111111\",\"InitiatingProcessRemoteSessionDeviceName\":null,\"InitiatingProcessRemoteSessionIP\":null,\"InitiatingProcessUniqueId\":\"11111111-1111-1111-1111-111111111111\",\"Timestamp\":\"2025-08-28T13:42:11.0632078Z\",\"MachineGroup\":null},\"Tenant\":\"DefaultTenant\"}",
+    "message": "{\"time\":\"2025-08-28T13:42:11.0632072Z\",\"tenantId\":\"11111111-1111-1111-1111-111111111111\",\"operationName\":\"Publish\",\"category\":\"AdvancedHunting-DeviceLogonEvents\",\"properties\":{\"AccountName\":\"user1\",\"AccountDomain\":\"example.com\",\"LogonType\":\"Interactive\",\"DeviceId\":\"68b329da9893e34099c7d8ad5cb9c940\",\"DeviceName\":\"example.com\",\"ReportId\":21833,\"Timestamp\":\"2025-08-28T13:42:11.0632072Z\",\"AccountSid\":\"S-1-1-11-1-1\",\"AppGuardContainerId\":\"\",\"LogonId\":111111,\"RemoteIP\":\"1.1.1.1\",\"RemotePort\":null,\"RemoteDeviceName\":\"\",\"ActionType\":\"InvalidUserNameOrPassword\",\"MachineGroup\":\"UnassignedGroup\"},\"Tenant\":\"DefaultTenant\"}",
     "event": {
       "category": [
         "authentication"
@@ -11,54 +11,44 @@
       "dataset": "device_logon_events",
       "outcome": "InvalidUserNameOrPassword",
       "type": [
-        "info"
+        "start"
       ]
     },
     "@timestamp": "2025-08-28T13:42:11.063207Z",
     "action": {
       "name": "Publish",
-      "outcome": "InvalidUserNameOrPassword",
       "properties": {
-        "InitiatingProcessSessionId": "11111111-1111-1111-1111-111111111111",
-        "IsInitiatingProcessRemoteSession": "11111111-1111-1111-1111-111111111111",
-        "LogonType": "Network",
-        "RemoteDeviceName": "kali",
-        "RemoteIPType": "Private"
+        "AccountSid": "S-1-1-11-1-1",
+        "LogonId": "111111",
+        "LogonType": "Interactive",
+        "RemoteIPType": "None",
+        "IsLocalAdmin": "None"
       },
-      "type": "LogonFailed"
+      "type": "InvalidUserNameOrPassword"
     },
     "agent": {
-      "id": "device-test"
-    },
-    "destination": {
-      "address": "1.1.1.1",
-      "ip": "1.1.1.1",
-      "port": 63914
+      "id": "68b329da9893e34099c7d8ad5cb9c940"
     },
     "host": {
-      "id": "device-test",
+      "id": "68b329da9893e34099c7d8ad5cb9c940",
       "name": "example.com"
     },
     "microsoft": {
       "defender": {
         "report": {
-          "id": "270478"
+          "id": "21833"
         }
       }
-    },
-    "network": {
-      "protocol": "NTLM"
-    },
-    "process": {
-      "parent": {
-        "pid": 0
-      },
-      "pid": 0
     },
     "related": {
       "ip": [
         "1.1.1.1"
       ]
+    },
+    "sekoiaio": {
+      "server": {
+        "name": "example.com"
+      }
     }
   }
 }
