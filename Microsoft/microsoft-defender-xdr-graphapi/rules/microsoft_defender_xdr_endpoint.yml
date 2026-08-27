@@ -1,0 +1,28 @@
+version: 2.0
+uuid: 40e56ba1-0c4b-4169-a029-5d56c3c2f73c
+format_uuid: f5ec9a05-7a5c-48a7-8898-057387d7c5d4
+rule: Microsoft Defender XDR (Graph API) Endpoint Alert
+description: >-
+  Microsoft Defender XDR has raised an alert for Microsoft Defender for Endpoint. The alert info and evidence events are grouped with the similarity into the same Sekoia.io alert.
+sources: https://learn.microsoft.com/en-us/microsoft-365/security/defender/microsoft-365-defender
+effort: master
+detection:
+  selection:
+    sekoiaio.intake.dialect_uuid: "f5ec9a05-7a5c-48a7-8898-057387d7c5d4" # Microsoft Defender XDR GraphAPI
+    service.name: "microsoftDefenderForEndpoint"
+    event.category: threat
+  condition: selection
+alert_category: intrusions
+alert_type: system-compromise
+alert_severity: 50
+attack:
+  - T1204
+  - T1059
+  - T1569
+data_sources:
+  - Anti-virus
+similarity_strategy:
+  - microsoft.defender.alert.id
+  - sekoiaio.entity.uuid
+tags:
+  - Microsoft Defender XDR
